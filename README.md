@@ -1,4 +1,4 @@
-EXIT VELOCITY PROJECTION — README.txt
+BASEBALL EXIT VELOCITY PROJECTION — README.txt
 Reproducible code and report for projecting MLB-level average exit velocity (EV) into the 2024 season using Bayesian hierarchical models in Stan.
 
 -------------------------------------------------------------------------------
