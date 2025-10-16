@@ -1,0 +1,30 @@
+# Data & artifacts (keep code, ignore outputs)
+data/
+runs/
+run/
+reports/
+figures/
+cmdstan_csv/
+
+# Common file types produced by runs
+*.csv
+*.parquet
+*.feather
+*.arrow
+*.tsv
+*.txt
+*.log
+*.rds
+
+# Jupyter & Python cruft
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# macOS cruft
+.DS_Store
+**/.DS_Store
+
+# Editors
+.vscode/
+.idea/
